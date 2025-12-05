@@ -1,0 +1,15 @@
+# ==============================================
+# Configuración de ngrok
+# ==============================================
+# IMPORTANTE: ngrok requiere un authtoken gratuito
+#
+authtoken: 36Lh7tSWistEe60vIBec5se4mIA_3NGU2vMEmgA3PWuNsJcYt
+
+version: "2"
+
+tunnels:
+  n8n:
+    proto: http
+    addr: n8n:5678
+    # Si tienes cuenta de ngrok con dominio fijo, descomenta:
+    # domain: tu-n8n.ngrok-free.app
